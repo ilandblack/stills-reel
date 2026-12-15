@@ -1,0 +1,107 @@
+{
+  "end": 8,
+  "out": "out/demo.mp4",
+  "voice": [],
+  "shots": [
+    {
+      "img": "k0.png",
+      "at": 0,
+      "zoom": [
+        1,
+        1.08
+      ]
+    },
+    {
+      "img": "k1.png",
+      "at": 2,
+      "zoom": [
+        1.1,
+        1
+      ],
+      "x": [
+        0.3,
+        0.6
+      ],
+      "in": {
+        "type": "whip"
+      }
+    },
+    {
+      "img": "k2.png",
+      "at": 4,
+      "zoom": [
+        1,
+        1.12
+      ],
+      "in": {
+        "type": "flash"
+      },
+      "shake": {
+        "at": 4.6,
+        "d": 0.4,
+        "amp": 14
+      }
+    },
+    {
+      "img": "k3.png",
+      "at": 6,
+      "zoom": [
+        1.05,
+        1
+      ],
+      "in": {
+        "type": "page"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "text": [
+        "Four still frames"
+      ],
+      "at": 0.3,
+      "to": 1.8,
+      "y": 520,
+      "size": 84
+    },
+    {
+      "text": [
+        "One JSON file"
+      ],
+      "at": 2.3,
+      "to": 3.8,
+      "y": 560,
+      "tail": [
+        540,
+        640,
+        760
+      ],
+      "size": 84
+    },
+    {
+      "kind": "swarm",
+      "text": "pop",
+      "at": 4.2,
+      "to": 5.8,
+      "count": 7,
+      "area": [
+        80,
+        300,
+        1000,
+        1100
+      ],
+      "size": 56
+    },
+    {
+      "text": [
+        "A reel"
+      ],
+      "at": 6.4,
+      "y": 760,
+      "style": "card",
+      "extra": "stills-reel",
+      "size": 84
+    }
+  ],
+  "beds": []
+}

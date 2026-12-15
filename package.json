@@ -1,0 +1,16 @@
+{
+  "name": "stills-reel",
+  "version": "1.0.0",
+  "description": "Build a 9:16 reel from still frames with one JSON config.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "demo": "tsx stills.ts examples/demo/reel.json",
+    "demo:voice": "sh examples/demo/make-voice.sh && tsx stills.ts examples/demo/reel-voice.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0"
+  },
+  "engines": { "node": ">=22" }
+}

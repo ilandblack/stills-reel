@@ -1,0 +1,125 @@
+{
+  "end": 9,
+  "out": "out/demo-voice.mp4",
+  "voice": [
+    {
+      "file": "vo/vo.m4a",
+      "from": 0,
+      "at": 0.3,
+      "lufs": -16,
+      "words": "vo/vo.words.json"
+    }
+  ],
+  "shots": [
+    {
+      "img": "k0.png",
+      "at": 0,
+      "zoom": [
+        1,
+        1.08
+      ]
+    },
+    {
+      "img": "k1.png",
+      "at": {
+        "word": "small"
+      },
+      "zoom": [
+        1.1,
+        1
+      ],
+      "x": [
+        0.3,
+        0.6
+      ],
+      "in": {
+        "type": "punch"
+      }
+    },
+    {
+      "img": "k2.png",
+      "at": {
+        "word": "listen"
+      },
+      "zoom": [
+        1,
+        1.12
+      ],
+      "in": {
+        "type": "flash"
+      }
+    },
+    {
+      "img": "k3.png",
+      "at": {
+        "word": "bubbles"
+      },
+      "zoom": [
+        1.05,
+        1
+      ],
+      "in": {
+        "type": "whip"
+      },
+      "shake": {
+        "at": {
+          "word": "pop"
+        },
+        "d": 0.4,
+        "amp": 16
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "kind": "words",
+      "to": 8.9,
+      "area": [
+        120,
+        360,
+        960,
+        1200
+      ],
+      "items": [
+        {
+          "text": "still frames",
+          "at": {
+            "word": "frames"
+          }
+        },
+        {
+          "text": "JSON",
+          "at": {
+            "word": "json"
+          }
+        },
+        {
+          "text": "listen",
+          "at": {
+            "word": "listen"
+          }
+        },
+        {
+          "text": "cuts\non words",
+          "at": {
+            "word": "cuts"
+          }
+        },
+        {
+          "text": "pop!",
+          "at": {
+            "word": "pop"
+          }
+        },
+        {
+          "text": "on time",
+          "at": {
+            "word": "time"
+          }
+        }
+      ],
+      "size": 84
+    }
+  ],
+  "beds": []
+}

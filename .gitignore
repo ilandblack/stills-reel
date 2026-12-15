@@ -1,0 +1,7 @@
+node_modules/
+out/
+.reel-bubbles/
+examples/demo/vo/
+node_modules/
+*.mp4
+.DS_Store
